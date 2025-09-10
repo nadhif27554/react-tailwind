@@ -2,7 +2,7 @@ const Hero = () => {
     return (
         <>
             <h1> 
-                materi mappping
+                materi mapppinG
             </h1>
         </>
     )
