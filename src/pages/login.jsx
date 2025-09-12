@@ -73,4 +73,4 @@ function loginPage() {
     )
 }
 
-export default App
+export default loginPage
